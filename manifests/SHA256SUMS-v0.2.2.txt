@@ -1,7 +1,7 @@
-4c9463b76af375e02a9cce94a0f836dabb57edc85a77d46f415813fcf12420f5  methodology-v0.2.2/SCORING-RUBRIC.md
-a71d6757aee3879cb05e28e3cdcf554c9e84585adb3caa1d8a31b5055b3990e8  methodology-v0.2.2/EVIDENCE-CONTRACT.md
 694197a52fbc601841bf72d44f5388e03ff7da377fa945b1a914671b68e29bce  methodology-v0.2.2/BLOCKER-RULES.md
+a71d6757aee3879cb05e28e3cdcf554c9e84585adb3caa1d8a31b5055b3990e8  methodology-v0.2.2/EVIDENCE-CONTRACT.md
 a78a7bdd8671ea97bd7d49a6425bb2f839824d78c24afbf748b8de0ac096eb20  methodology-v0.2.2/REVIEWER-INSTRUCTIONS.md
 8a57a7b4e93d923b4d26b020223de66e09dd498a51f402cbadc014b92befda2f  methodology-v0.2.2/REVISION-NOTES.md
+4c9463b76af375e02a9cce94a0f836dabb57edc85a77d46f415813fcf12420f5  methodology-v0.2.2/SCORING-RUBRIC.md
 a239a91abdc9ad9aacbfdc8cd27cba7592fdc34d98dedf101ff01e2b984e125e  packets-corrected/P01-corrected.md
 894852311f70d8a2b2c9ee96e562595e066dc0bf4d71ce63d8e4ff06d2814f44  packets-corrected/P02-corrected.md
