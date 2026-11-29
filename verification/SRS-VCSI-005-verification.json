@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "bundle_id": "SRS-VCSI-005",
+  "frozen_documents_verified": 7,
+  "pinned_evidence_blobs_verified": 13,
+  "cases_preserved": 8,
+  "all_payload_checksums_verified": 34,
+  "all_payload_files": 35,
+  "completed_reviewer_answers": 0,
+  "citation_diagnostics": [
+    {
+      "local_path": "evidence/aletheia-boundary/75d01d050d569a0d0fdf8a4c7e6674569f0e3e25/src/policy/resource.ts",
+      "requested_first_line": 1,
+      "requested_last_line": 26,
+      "available_last_line": 25,
+      "note": "Frozen citation extends past EOF; full exact blob supplied; frozen packet unchanged."
+    }
+  ],
+  "source_code_execution": "NOT_RUN (static package verification only)",
+  "zip_filename": "srs-vcsi-005-offline-reviewer.zip",
+  "zip_sha256": "e6ea64cc20f19f8ecfae99613778735b506711780f604474e4a0ffd4fd18a86f",
+  "zip_git_blob_sha1": "85d8a499f59fe75c9776d2fba6d4991a00700779",
+  "zip_size_bytes": 88607,
+  "zip_entries": 35,
+  "frozen_source_git_blob_ids": "7/7 matched",
+  "evidence_source_git_blob_ids": "13/13 matched",
+  "original_v0_2_2_manifest": "7/7 matched",
+  "zip_crc_and_exact_bytes": "PASS",
+  "deterministic_rebuild": "PASS",
+  "original_repository_files_to_preserve": 10,
+  "original_v0_2_2_zip_sha256": "54d73bbb7880a3f1e0a4dede6d1b4265fe183670bb696c991e4ce3f5ba0dd469",
+  "base_commit": "8697e55f60c1689b3c8da6657eab6f7336c9ea95",
+  "methodology_changes": 0,
+  "historical_case_grade_records": 0,
+  "case_answer_keys": 0,
+  "verification_scope": "Offline package content, source identity and delivery integrity; not software execution or methodology qualification",
+  "archive_extraction_and_standalone_verifier": "PASS",
+  "standard_library_isolated_python": "PASS",
+  "offline_navigation_links_checked": 32,
+  "offline_navigation_links": "PASS",
+  "full_rebuild_byte_identity": "PASS",
+  "tamper_rejection_checks": [
+    {
+      "case": "changed-source-byte",
+      "status": "PASS",
+      "detected": "Checksum mismatch: evidence/ScanPlan/71ce9705c00085040ba42bc82ba0e951a703f9f8/scanplan/core.py"
+    },
+    {
+      "case": "missing-frozen-document",
+      "status": "PASS",
+      "detected": "[Errno 2] No such file or directory: 'methodology-v0.2.2/SCORING-RUBRIC.md'"
+    },
+    {
+      "case": "unexpected-file",
+      "status": "PASS",
+      "detected": "Unexpected or unlisted files"
+    },
+    {
+      "case": "prefilled-grade-with-updated-checksums",
+      "status": "PASS",
+      "detected": "Ratings form contains completed answers"
+    },
+    {
+      "case": "changed-source-pin-with-updated-checksums",
+      "status": "PASS",
+      "detected": "Git blob mismatch: evidence/ScanPlan/71ce9705c00085040ba42bc82ba0e951a703f9f8/scanplan/core.py"
+    }
+  ],
+  "preservation_basis": "Publication adds files only; all ten pre-existing repository blobs must remain identical when the new commit is verified."
+}
