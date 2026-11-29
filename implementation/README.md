@@ -19,6 +19,12 @@ On Windows, use `py` in place of `python3`.
 
 The example is synthetic, with no historical case grades or real execution claims. It reproduces the rubric's arithmetic example: VCSI **[6.3, 12.5]**, evidence coverage **93.8%**, recommendation **HOLD** because a registered mandatory check is NOT_RUN. Exact values before display rounding are 6.25–12.50 and 93.75%. EPI is unassessed. See the [rendered example report](examples/synthetic-report.md).
 
+For incomplete execution, start with the [partial-assessment walkthrough and exact input schema](INPUT-SCHEMA.md). Its [short runnable example](examples/partial-assessment.json) demonstrates environment binding and automatic H2/H4/H5 holds without assigning a product defect or narrowing unknown severity:
+
+```sh
+python3 -m vcsi report examples/partial-assessment.json --format markdown
+```
+
 ## Assess a candidate
 
 Create a template using the candidate's full Git commit SHA:
@@ -44,7 +50,7 @@ Exit code **0 means a report/template was produced**, including a HOLD or BLOCKE
 
 ## Input records
 
-Use the generated template and [synthetic input](examples/synthetic-assessment.json) as structural examples. The tool accepts schema version 1 and methodology version `v0.2.2` only.
+Use the generated template and [synthetic input](examples/synthetic-assessment.json) as structural examples. The [exact field reference](INPUT-SCHEMA.md) distinguishes required keys from nullable values and explains partial evidence. The tool accepts schema version 1 and methodology version `v0.2.2` only.
 
 | Record | Fields and meaning |
 |---|---|

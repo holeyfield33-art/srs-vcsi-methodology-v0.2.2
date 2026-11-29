@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "methodology_version": "v0.2.2",
+  "assessment_id": "SYNTHETIC-PARTIAL-EXAMPLE",
+  "scope_id": "Illustrative incomplete execution; no real repository grades or executions",
+  "scope_kind": "whole_repository",
+  "candidate_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "reviewer_id": "synthetic-local-reviewer",
+  "indicators": [
+    {
+      "indicator_id": "V3.3",
+      "assessment_state": "ASSESSED_PARTIAL",
+      "grade_lower": 0,
+      "grade_upper": 3,
+      "rationale": "Synthetic static inspection found regression assertions, but the dynamic suite stopped at an unavailable native dependency. Candidate-linked sensitivity and the remaining scope are unresolved; no software deficiency is established.",
+      "evidence_refs": ["synthetic:static-assertion-inspection", "synthetic:incomplete-suite-log"],
+      "check_ids": ["CHECK-NATIVE-SUITE"],
+      "finding_ids": [],
+      "unresolved_reason_codes": ["RESULT_INCOMPLETE", "LINKAGE_UNKNOWN"]
+    }
+  ],
+  "findings": [],
+  "gate": {
+    "register_frozen": true,
+    "decision_owner": "synthetic-owner",
+    "target_environment": "synthetic-local",
+    "identity": {
+      "candidate": {"established": true, "evidence_refs": ["synthetic:pinned-head"]},
+      "evidence_integrity": {"established": true, "evidence_refs": ["synthetic:evidence-digests"]},
+      "scope": {"established": true, "evidence_refs": ["synthetic:frozen-scope"]},
+      "environment": {"established": true, "evidence_refs": ["synthetic:runtime-versions"]}
+    },
+    "independent_review": {"required": true, "complete": false, "evidence_refs": []},
+    "owner_authorization": {"required": true, "complete": false, "evidence_refs": []},
+    "checks": [
+      {
+        "id": "CHECK-NATIVE-SUITE",
+        "mandatory": true,
+        "invariant_id": "INV-ISOLATION",
+        "method": "dynamic",
+        "oracle": "Synthetic untrusted code cannot read the protected fixture or invoke a host write.",
+        "required_candidate_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "required_environment": "synthetic-local",
+        "outcome": "INCOMPLETE",
+        "candidate_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "environment": "synthetic-local",
+        "evidence_refs": ["synthetic:incomplete-suite-log"]
+      }
+    ],
+    "critical_invariants": [
+      {
+        "id": "INV-ISOLATION",
+        "critical_impact_condition": "Synthetic untrusted code reads a protected fixture or performs a forbidden host write.",
+        "check_ids": ["CHECK-NATIVE-SUITE"]
+      }
+    ],
+    "blockers": [],
+    "holds": [],
+    "discoveries": []
+  }
+}
