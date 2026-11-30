@@ -1,5 +1,7 @@
 # Input schema and partial-assessment walkthrough
 
+[Repository overview](../README.md) · [CLI and scoring guide](README.md) · [Changelog](../CHANGELOG.md)
+
 This guide describes the existing v0.1.0 JSON format. The scoring and evidence rules remain frozen at v0.2.2. Examples are synthetic; their references are illustrative declarations, not real execution records or historical case grades.
 
 ## Start with incomplete evidence

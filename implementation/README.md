@@ -1,5 +1,7 @@
 # VCSI scoring and reporting tool — v0.1.0
 
+[Repository overview](../README.md) · [Exact input schema](INPUT-SCHEMA.md) · [Changelog](../CHANGELOG.md) · [Frozen reviewer download](../SRS-VCSI-005.md)
+
 Turn supplied reviewer assessments into VCSI/EPI bounds, evidence coverage and a separate readiness recommendation. This first implementation runs offline with the Python standard library. It does not inspect a repository or assign grades for you.
 
 The implementation follows the frozen [v0.2.2 rubric](../methodology-v0.2.2/SCORING-RUBRIC.md), [evidence contract](../methodology-v0.2.2/EVIDENCE-CONTRACT.md) and [blocker rules](../methodology-v0.2.2/BLOCKER-RULES.md). Those documents, the packets and both published ZIPs remain unchanged. Implementation was authorized after publication of SRS-VCSI-005. The methodology remains a research candidate; software tests establish implementation behavior, not independent detection reliability or commercial qualification.
@@ -15,7 +17,7 @@ cd implementation
 python3 -m vcsi report examples/synthetic-assessment.json --format markdown
 ```
 
-On Windows, use `py` in place of `python3`.
+On Windows, use `py -3` in place of `python3`. Confirm the selected interpreter is Python 3.11 or newer.
 
 The example is synthetic, with no historical case grades or real execution claims. It reproduces the rubric's arithmetic example: VCSI **[6.3, 12.5]**, evidence coverage **93.8%**, recommendation **HOLD** because a registered mandatory check is NOT_RUN. Exact values before display rounding are 6.25–12.50 and 93.75%. EPI is unassessed. See the [rendered example report](examples/synthetic-report.md).
 
@@ -99,4 +101,4 @@ Precedence is **BLOCKED → HOLD → READY_FOR_OWNER_REVIEW**. A grade of 3 is n
 python3 -W error -m unittest discover -s tests -v
 ```
 
-The tests use synthetic fixtures and the frozen manual computation oracle. They cover bounds/coverage, N/A redistribution, EPI-pre separation, packet suppression, attribution, chronology, gate precedence, candidate binding, strict JSON handling and output preservation. The published reviewer ZIP is not altered or used as an answer key.
+The current suite passes **72/72 tests** with warnings treated as errors on Python **3.12.14**. The tests use synthetic fixtures and the frozen manual computation oracle. They cover bounds/coverage, N/A redistribution, EPI-pre separation, packet suppression, attribution, chronology, gate precedence, candidate binding, strict JSON handling and output preservation. The published reviewer ZIP is not altered or used as an answer key. See the [changelog](../CHANGELOG.md) for the implementation and documentation checkpoints; independent methodology qualification remains open.
