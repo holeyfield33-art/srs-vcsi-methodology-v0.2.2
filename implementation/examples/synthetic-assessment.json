@@ -1,0 +1,364 @@
+{
+  "schema_version": 1,
+  "methodology_version": "v0.2.2",
+  "assessment_id": "SYNTHETIC-ARITHMETIC-DEMO",
+  "scope_id": "Illustrative rubric arithmetic; not an assessment of any repository",
+  "scope_kind": "change_slice",
+  "candidate_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "reviewer_id": "synthetic-fixture-generator",
+  "indicators": [
+    {
+      "indicator_id": "V1.1",
+      "assessment_state": "ASSESSED_COMPLETE",
+      "grade_lower": 0,
+      "grade_upper": 0,
+      "rationale": "Synthetic case constructed to exercise arithmetic, not a project assessment.",
+      "evidence_refs": [
+        "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+      ],
+      "check_ids": [
+        "SCOPED"
+      ],
+      "finding_ids": [],
+      "unresolved_reason_codes": []
+    },
+    {
+      "indicator_id": "V2.1",
+      "assessment_state": "ASSESSED_COMPLETE",
+      "grade_lower": 0,
+      "grade_upper": 0,
+      "rationale": "Synthetic case constructed to exercise arithmetic, not a project assessment.",
+      "evidence_refs": [
+        "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+      ],
+      "check_ids": [
+        "SCOPED"
+      ],
+      "finding_ids": [],
+      "unresolved_reason_codes": []
+    },
+    {
+      "indicator_id": "V2.2",
+      "assessment_state": "ASSESSED_COMPLETE",
+      "grade_lower": 0,
+      "grade_upper": 0,
+      "rationale": "Synthetic case constructed to exercise arithmetic, not a project assessment.",
+      "evidence_refs": [
+        "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+      ],
+      "check_ids": [
+        "SCOPED"
+      ],
+      "finding_ids": [],
+      "unresolved_reason_codes": []
+    },
+    {
+      "indicator_id": "V2.3",
+      "assessment_state": "ASSESSED_COMPLETE",
+      "grade_lower": 0,
+      "grade_upper": 0,
+      "rationale": "Synthetic case constructed to exercise arithmetic, not a project assessment.",
+      "evidence_refs": [
+        "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+      ],
+      "check_ids": [
+        "SCOPED"
+      ],
+      "finding_ids": [],
+      "unresolved_reason_codes": []
+    },
+    {
+      "indicator_id": "V2.4",
+      "assessment_state": "ASSESSED_COMPLETE",
+      "grade_lower": 0,
+      "grade_upper": 0,
+      "rationale": "Synthetic case constructed to exercise arithmetic, not a project assessment.",
+      "evidence_refs": [
+        "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+      ],
+      "check_ids": [
+        "SCOPED"
+      ],
+      "finding_ids": [],
+      "unresolved_reason_codes": []
+    },
+    {
+      "indicator_id": "V3.1",
+      "assessment_state": "ASSESSED_COMPLETE",
+      "grade_lower": 0,
+      "grade_upper": 0,
+      "rationale": "Synthetic case constructed to exercise arithmetic, not a project assessment.",
+      "evidence_refs": [
+        "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+      ],
+      "check_ids": [
+        "SCOPED"
+      ],
+      "finding_ids": [],
+      "unresolved_reason_codes": []
+    },
+    {
+      "indicator_id": "V3.2",
+      "assessment_state": "ASSESSED_COMPLETE",
+      "grade_lower": 0,
+      "grade_upper": 0,
+      "rationale": "Synthetic case constructed to exercise arithmetic, not a project assessment.",
+      "evidence_refs": [
+        "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+      ],
+      "check_ids": [
+        "SCOPED"
+      ],
+      "finding_ids": [],
+      "unresolved_reason_codes": []
+    },
+    {
+      "indicator_id": "V3.3",
+      "assessment_state": "ASSESSED_COMPLETE",
+      "grade_lower": 0,
+      "grade_upper": 0,
+      "rationale": "Synthetic case constructed to exercise arithmetic, not a project assessment.",
+      "evidence_refs": [
+        "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+      ],
+      "check_ids": [
+        "SCOPED"
+      ],
+      "finding_ids": [],
+      "unresolved_reason_codes": []
+    },
+    {
+      "indicator_id": "V3.4",
+      "assessment_state": "ASSESSED_COMPLETE",
+      "grade_lower": 0,
+      "grade_upper": 0,
+      "rationale": "Synthetic case constructed to exercise arithmetic, not a project assessment.",
+      "evidence_refs": [
+        "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+      ],
+      "check_ids": [
+        "SCOPED"
+      ],
+      "finding_ids": [],
+      "unresolved_reason_codes": []
+    },
+    {
+      "indicator_id": "V4.1",
+      "assessment_state": "ASSESSED_COMPLETE",
+      "grade_lower": 0,
+      "grade_upper": 0,
+      "rationale": "Synthetic case constructed to exercise arithmetic, not a project assessment.",
+      "evidence_refs": [
+        "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+      ],
+      "check_ids": [
+        "SCOPED"
+      ],
+      "finding_ids": [],
+      "unresolved_reason_codes": []
+    },
+    {
+      "indicator_id": "V4.2",
+      "assessment_state": "ASSESSED_COMPLETE",
+      "grade_lower": 0,
+      "grade_upper": 0,
+      "rationale": "Synthetic case constructed to exercise arithmetic, not a project assessment.",
+      "evidence_refs": [
+        "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+      ],
+      "check_ids": [
+        "SCOPED"
+      ],
+      "finding_ids": [],
+      "unresolved_reason_codes": []
+    },
+    {
+      "indicator_id": "V4.3",
+      "assessment_state": "ASSESSED_COMPLETE",
+      "grade_lower": 0,
+      "grade_upper": 0,
+      "rationale": "Synthetic case constructed to exercise arithmetic, not a project assessment.",
+      "evidence_refs": [
+        "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+      ],
+      "check_ids": [
+        "SCOPED"
+      ],
+      "finding_ids": [],
+      "unresolved_reason_codes": []
+    },
+    {
+      "indicator_id": "V4.4",
+      "assessment_state": "ASSESSED_COMPLETE",
+      "grade_lower": 0,
+      "grade_upper": 0,
+      "rationale": "Synthetic case constructed to exercise arithmetic, not a project assessment.",
+      "evidence_refs": [
+        "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+      ],
+      "check_ids": [
+        "SCOPED"
+      ],
+      "finding_ids": [],
+      "unresolved_reason_codes": []
+    },
+    {
+      "indicator_id": "V1.2",
+      "assessment_state": "ASSESSED_COMPLETE",
+      "grade_lower": 1,
+      "grade_upper": 1,
+      "rationale": "Synthetic case constructed to exercise arithmetic, not a project assessment.",
+      "evidence_refs": [
+        "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+      ],
+      "check_ids": [
+        "SCOPED"
+      ],
+      "finding_ids": [
+        "F-V1.2"
+      ],
+      "unresolved_reason_codes": []
+    },
+    {
+      "indicator_id": "V1.3",
+      "assessment_state": "ASSESSED_COMPLETE",
+      "grade_lower": 2,
+      "grade_upper": 2,
+      "rationale": "Synthetic case constructed to exercise arithmetic, not a project assessment.",
+      "evidence_refs": [
+        "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+      ],
+      "check_ids": [
+        "SCOPED"
+      ],
+      "finding_ids": [
+        "F-V1.3"
+      ],
+      "unresolved_reason_codes": []
+    },
+    {
+      "indicator_id": "V1.4",
+      "assessment_state": "ASSESSED_PARTIAL",
+      "grade_lower": 0,
+      "grade_upper": 3,
+      "rationale": "Synthetic case constructed to exercise arithmetic, not a project assessment.",
+      "evidence_refs": [
+        "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+      ],
+      "check_ids": [
+        "SCOPED"
+      ],
+      "finding_ids": [],
+      "unresolved_reason_codes": [
+        "EXECUTION_NOT_RUN"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F-V1.2",
+      "episode_id": "EP-V1.2",
+      "primary_indicator": "V1.2",
+      "supported_grade": 1,
+      "requirement_id": "SYNTHETIC-REQ-V1.2",
+      "observed_behavior": "Synthetic scoped deficiency for the declared ordinal anchor",
+      "expected_behavior": "Synthetic obligation satisfied",
+      "materiality": "Synthetic anchor 1",
+      "evidence_refs": [
+        "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+      ]
+    },
+    {
+      "id": "F-V1.3",
+      "episode_id": "EP-V1.3",
+      "primary_indicator": "V1.3",
+      "supported_grade": 2,
+      "requirement_id": "SYNTHETIC-REQ-V1.3",
+      "observed_behavior": "Synthetic scoped deficiency for the declared ordinal anchor",
+      "expected_behavior": "Synthetic obligation satisfied",
+      "materiality": "Synthetic anchor 2",
+      "evidence_refs": [
+        "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+      ]
+    }
+  ],
+  "gate": {
+    "register_frozen": true,
+    "decision_owner": "synthetic-owner",
+    "target_environment": "synthetic",
+    "identity": {
+      "candidate": {
+        "established": true,
+        "evidence_refs": [
+          "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+        ]
+      },
+      "environment": {
+        "established": true,
+        "evidence_refs": [
+          "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+        ]
+      },
+      "evidence_integrity": {
+        "established": true,
+        "evidence_refs": [
+          "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+        ]
+      },
+      "scope": {
+        "established": true,
+        "evidence_refs": [
+          "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+        ]
+      }
+    },
+    "independent_review": {
+      "required": true,
+      "complete": true,
+      "evidence_refs": [
+        "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+      ]
+    },
+    "owner_authorization": {
+      "required": true,
+      "complete": true,
+      "evidence_refs": [
+        "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+      ]
+    },
+    "checks": [
+      {
+        "id": "SCOPED",
+        "mandatory": true,
+        "invariant_id": "SYNTHETIC-INVARIANT",
+        "method": "static",
+        "oracle": "Synthetic explicit oracle for these test records",
+        "required_candidate_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "required_environment": "synthetic",
+        "outcome": "PASS",
+        "candidate_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "environment": "synthetic",
+        "evidence_refs": [
+          "synthetic-fixture: scoped oracle result (illustrative, not a real execution)"
+        ]
+      },
+      {
+        "id": "MANDATORY-NEGATIVE",
+        "mandatory": true,
+        "invariant_id": "SYNTHETIC-INVARIANT",
+        "method": "static",
+        "oracle": "Synthetic explicit oracle for these test records",
+        "required_candidate_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "required_environment": "synthetic",
+        "outcome": "NOT_RUN",
+        "candidate_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "environment": "synthetic",
+        "evidence_refs": []
+      }
+    ],
+    "critical_invariants": [],
+    "blockers": [],
+    "holds": [],
+    "discoveries": []
+  }
+}
